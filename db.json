@@ -1,0 +1,234 @@
+{
+  "users": [
+    {
+      "id": "u-1",
+      "name": "Administrador",
+      "email": "admin@tonerflow.com",
+      "role": "admin",
+      "password": "admin"
+    },
+    {
+      "id": "u-2",
+      "name": "Operador de Estoque",
+      "email": "user@tonerflow.com",
+      "role": "user",
+      "password": "user"
+    }
+  ],
+  "locais": [
+    {
+      "id": "l-1",
+      "nome": "Gestão Cirúrgica"
+    },
+    {
+      "id": "l-2",
+      "nome": "Exames"
+    },
+    {
+      "id": "l-3",
+      "nome": "Centro Cirúrgico"
+    },
+    {
+      "id": "l-4",
+      "nome": "Recepção 1"
+    },
+    {
+      "id": "l-5",
+      "nome": "Recepção 2"
+    },
+    {
+      "id": "l-6",
+      "nome": "Recepção 3"
+    },
+    {
+      "id": "l-7",
+      "nome": "Recepção 4"
+    },
+    {
+      "id": "l-8",
+      "nome": "Recepção 5"
+    },
+    {
+      "id": "l-9",
+      "nome": "Recepção 6"
+    },
+    {
+      "id": "l-10",
+      "nome": "Recepção 7"
+    },
+    {
+      "id": "l-11",
+      "nome": "Recepção 8"
+    },
+    {
+      "id": "l-12",
+      "nome": "Recepção 9"
+    },
+    {
+      "id": "l-13",
+      "nome": "Recepção 10"
+    },
+    {
+      "id": "l-14",
+      "nome": "Posto de Enfermagem"
+    }
+  ],
+  "products": [
+    {
+      "id": "p-1",
+      "name": "Toner Brother TN-2420 Preto",
+      "type": "toner",
+      "brand": "Brother",
+      "model": "TN-2420",
+      "code": "TN2420",
+      "stock": 15,
+      "minStock": 5,
+      "price": 129.9,
+      "compatibilities": [
+        "Brother HLL2350DW",
+        "Brother MFCL2710DW"
+      ],
+      "imgUrl": ""
+    },
+    {
+      "id": "p-2",
+      "name": "Toner HP CF217A Preto",
+      "type": "toner",
+      "brand": "HP",
+      "model": "CF217A",
+      "code": "HP17A",
+      "stock": 2,
+      "minStock": 5,
+      "price": 99,
+      "compatibilities": [
+        "HP LaserJet Pro M102w",
+        "HP LaserJet Pro MFP M130fn"
+      ],
+      "imgUrl": ""
+    },
+    {
+      "id": "p-3",
+      "name": "Cilindro Brother DR-2400",
+      "type": "cilindro",
+      "brand": "Brother",
+      "model": "DR-2400",
+      "code": "DR2400",
+      "stock": 8,
+      "minStock": 3,
+      "price": 189.5,
+      "compatibilities": [
+        "Brother HLL2350DW",
+        "Brother MFCL2710DW"
+      ],
+      "imgUrl": ""
+    },
+    {
+      "id": "p-4",
+      "name": "Cilindro HP CF219A",
+      "type": "cilindro",
+      "brand": "HP",
+      "model": "CF219A",
+      "code": "HP19A",
+      "stock": 1,
+      "minStock": 3,
+      "price": 159,
+      "compatibilities": [
+        "HP LaserJet Pro M102w",
+        "HP LaserJet Pro MFP M130fn"
+      ],
+      "imgUrl": ""
+    },
+    {
+      "id": "p-5",
+      "name": "Toner Samsung MLT-D111S Preto",
+      "type": "toner",
+      "brand": "Samsung",
+      "model": "MLT-D111S",
+      "code": "MLT111",
+      "stock": 12,
+      "minStock": 4,
+      "price": 89.9,
+      "compatibilities": [
+        "Samsung M2020",
+        "Samsung M2070W"
+      ],
+      "imgUrl": ""
+    }
+  ],
+  "movimentacoes": [
+    {
+      "id": "m-1",
+      "productId": "p-1",
+      "productName": "Toner Brother TN-2420 Preto",
+      "productType": "toner",
+      "type": "entrada",
+      "quantity": 10,
+      "reason": "Compra de novos suprimentos",
+      "notes": "Nota fiscal NF-94827",
+      "user": "Administrador",
+      "date": "2026-05-20T10:30:00Z"
+    },
+    {
+      "id": "m-2",
+      "productId": "p-2",
+      "productName": "Toner HP CF217A Preto",
+      "productType": "toner",
+      "type": "saida",
+      "quantity": 3,
+      "reason": "Troca periódica no setor Financeiro",
+      "notes": "Impressora FIL-01",
+      "user": "Operador de Estoque",
+      "date": "2026-05-24T14:15:00Z"
+    },
+    {
+      "id": "m-3",
+      "productId": "p-4",
+      "productName": "Cilindro HP CF219A",
+      "productType": "cilindro",
+      "type": "saida",
+      "quantity": 1,
+      "reason": "Troca por desgaste de imagem",
+      "notes": "Unidade TI-03",
+      "user": "Administrador",
+      "date": "2026-05-25T09:00:00Z"
+    }
+  ],
+  "solicitacoes": [],
+  "impressoras": [
+    {
+      "id": "i-1",
+      "name": "Impressora Refeitório Brother",
+      "model": "Brother MFCL2710DW",
+      "serialNumber": "BR392817A",
+      "location": "Refeitório - Térreo",
+      "compatibleSupplies": [
+        "TN-2420",
+        "DR-2400"
+      ],
+      "status": "operacional"
+    },
+    {
+      "id": "i-2",
+      "name": "HP LaserJet Financeiro",
+      "model": "HP LaserJet Pro M102w",
+      "serialNumber": "HP912837C",
+      "location": "Escritório Administrativo",
+      "compatibleSupplies": [
+        "CF217A",
+        "CF219A"
+      ],
+      "status": "operacional"
+    },
+    {
+      "id": "i-3",
+      "name": "Samsung TI Principal",
+      "model": "Samsung M2070W",
+      "serialNumber": "SAM22918F",
+      "location": "Suporte TI - Sala 12",
+      "compatibleSupplies": [
+        "MLT-D111S"
+      ],
+      "status": "manutencao"
+    }
+  ]
+}
